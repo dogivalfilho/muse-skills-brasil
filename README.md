@@ -54,6 +54,10 @@ Três níveis, 16 aulas, exercício pra mostrar no fórum e certificado por nív
 
 Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
 
+## Rede Muse: família e equipe trabalhando juntas
+
+Conector liga o Muse nas suas contas. Rede Muse liga o seu Muse no Muse de outra pessoa: os agentes combinam horário, passam recado, dividem tarefa e cuidam de plano junto, sem você virar mensageiro. Cada conexão tem regra escrita por você do que pode compartilhar, com quem e pra quê; fora da regra, pergunta antes. A [aula da Rede Muse](curso/medio/aula-08-rede-muse.md) ensina a começar estreito e ampliar com confiança.
+
 ## Ainda não usa o Muse? Entre ganhando 1 bilhão de tokens
 
 <div align="center">
