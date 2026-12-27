@@ -1,0 +1,41 @@
+# Curso Muse na Prática
+
+O primeiro curso brasileiro de skills do Muse, gratuito, dentro do Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse.
+
+Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a passo e um exercício para fazer e mostrar no tópico da aula no fórum. A dúvida de cada aula vai para a categoria **Dúvidas** do fórum, onde a resposta ajuda você e quem vier depois.
+
+## Como funciona
+
+- Três níveis, do primeiro passo ao teto: básico, médio e avançado.
+- Uma aula por vez, na ordem. Quem termina um nível ganha o próximo.
+- Exercício feito se mostra no fórum. Aprender ensinando fixa o aprendizado.
+- Gratuito no nascimento e para quem chegou primeiro. Turma fechada e certificado, se um dia existirem, não fecham a porta de quem começou aqui.
+
+## Básico, pra quem chegou agora
+
+1. [Primeiros passos](basico/aula-01-primeiros-passos.md): o que o Muse faz, conversa, memória e limites honestos.
+2. [Pedir bem e aprovar em lote](basico/aula-02-pedir-bem.md): tarefa completa com contexto, aprovação de uma vez e correção sem repetição.
+3. [Organizar arquivos](basico/aula-03-organizar-arquivos.md): nome padronizado, pasta rasa e arquivo achável em 30 segundos.
+4. [Backup 3-2-1](basico/aula-04-backup-3-2-1.md): três cópias, duas mídias, uma fora de casa, para o que não tem refação.
+5. [Resposta ponto a ponto](basico/aula-05-resposta-ponto-a-ponto.md): réplica fundamentada, fato conferido e pedido concreto.
+
+## Médio, pra quem usa todo dia (em breve)
+
+1. Skills: ler antes de instalar e adaptar às suas regras.
+2. Autocrítica de criador: vídeo e arte que não voltam com correção.
+3. Identidade visual em miniatura.
+4. Gestão de redes sociais com calendário e leitura de desempenho.
+5. Negociação de vendas sem revelar o piso.
+6. Vídeo de divulgação com IA e rótulo, sem fingir depoimento.
+
+## Avançado, pra quem quer o teto (em breve)
+
+1. Fotografia avançada com edição que preserva a verdade.
+2. Automação confiável: rotina que avisa quando falha, não cala.
+3. Orquestração de agentes trabalhando em paralelo.
+4. Investigação OSINT lícita com fonte e grau de confiança.
+5. Prova digital forense: hash, custódia e linha do tempo.
+
+## Comece agora
+
+Abra a [Aula 1](basico/aula-01-primeiros-passos.md), faça o exercício e mostre o resultado no fórum. Travou em algum passo? Traga a dúvida para a categoria **Dúvidas**, contando o que tentou e o que aconteceu.
