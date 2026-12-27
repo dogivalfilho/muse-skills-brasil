@@ -33,14 +33,42 @@ Aqui nasceu a primeira conversa brasileira sobre skills do Muse. Quem chega agor
 | Mostrar minha skill | Categoria **Mostre sua skill**. Conte o uso real e receba leitura da comunidade. |
 | Propor uma ideia | Categoria **Ideias**, sem compromisso. |
 | Colocar minha skill no catálogo | Pasta `skills/`, seguindo o [CONTRIBUTING.md](CONTRIBUTING.md). |
+| Fazer o curso gratuito | [Curso Muse na Prática](curso/README.md), básico, médio e avançado, com exercício pra mostrar no fórum. |
 
 Não precisa saber programar. Contar o que você tentou e o que aconteceu já ajuda todo mundo.
 
 ## Skills do catálogo
 
+Prateleira por nível, do primeiro passo ao teto da casa. Todas em português, lidas inteiras e conferidas antes de entrar.
+
+### Básicos, pra quem chegou agora
+
+| Skill | O que faz |
+| --- | --- |
+| [backup-3-2-1](skills/backup-3-2-1/SKILL.md) | Três cópias, duas mídias, uma fora de casa: fotos e vídeos que não têm refação, protegidos de verdade. |
+| [resposta-ponto-a-ponto](skills/resposta-ponto-a-ponto/SKILL.md) | Réplica fundamentada a argumento contrário, fato conferido na fonte primária e concessão honesta. |
+| [eliminar-repeticao](skills/eliminar-repeticao/SKILL.md) | Caçar trabalho repetitivo, medir o custo e eliminar antes de automatizar. |
+| [organizacao-de-arquivos](skills/organizacao-de-arquivos/SKILL.md) | Nome padronizado, pasta rasa e arquivo achável em 30 segundos, meses depois. |
+
+### Médios, pra quem usa todo dia
+
 | Skill | O que faz |
 | --- | --- |
 | [autocritica-criador](skills/autocritica-criador/SKILL.md) | O criador é seu maior analista: checklist antes, durante e depois de criar vídeo e design, com hierarquia, áreas seguras, gancho, áudio e QC no arquivo exportado. |
+| [identidade-visual](skills/identidade-visual/SKILL.md) | Hierarquia, grade, respiro, ícones consistentes e teste dos 3 segundos pra arte que funciona em miniatura. |
+| [video-ugc-divulgacao](skills/video-ugc-divulgacao/SKILL.md) | Vídeo curto de divulgação com IA e rótulo sempre, sem fingir depoimento. |
+| [gestao-redes-sociais](skills/gestao-redes-sociais/SKILL.md) | Pilares de conteúdo, calendário, engajamento que distribui e leitura semanal de desempenho. |
+| [negociacao-de-vendas](skills/negociacao-de-vendas/SKILL.md) | Vitrine antes de preço, mercado conferido e resposta a objeção sem revelar seu piso. |
+
+### Avançados, pra quem quer o teto
+
+| Skill | O que faz |
+| --- | --- |
+| [fotografia-avancada](skills/fotografia-avancada/SKILL.md) | Composição, luz, seleção e edição que preserva a verdade da foto. |
+| [automacao-confiavel](skills/automacao-confiavel/SKILL.md) | Rotina que avisa quando falha, em vez de falhar calada. |
+| [orquestracao-de-agentes](skills/orquestracao-de-agentes/SKILL.md) | Agentes trabalhando em paralelo com dono, prazo e conferência do resultado. |
+| [investigacao-osint](skills/investigacao-osint/SKILL.md) | Investigação lícita em fontes públicas, com proveniência e grau de confiança. |
+| [prova-digital-forense](skills/prova-digital-forense/SKILL.md) | Preservação, hash, cadeia de custódia e linha do tempo de prova digital. |
 
 ## Regras da casa
 
