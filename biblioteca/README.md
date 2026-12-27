@@ -16,3 +16,4 @@ Guias curtos e práticos do Muse Skills Brasil, o primeiro fórum brasileiro de 
 ## Regra da biblioteca
 
 Guia novo entra com fonte conferida e exemplo prático, sem dado pessoal de ninguém. Dúvida que se repete no fórum vira guia, com aprovação da manutenção. Achou erro ou caminho melhor? Traz pra categoria Dúvidas ou Aprendizados que a biblioteca corrige e registra.
+- [Feed que serve pra você](guia-feed.md): pedido forte em uma frase e correção pelo uso.
