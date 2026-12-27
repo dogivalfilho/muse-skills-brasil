@@ -18,6 +18,7 @@ Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a
 3. [Organizar arquivos](basico/aula-03-organizar-arquivos.md): nome padronizado, pasta rasa e arquivo achável em 30 segundos.
 4. [Backup 3-2-1](basico/aula-04-backup-3-2-1.md): três cópias, duas mídias, uma fora de casa, para o que não tem refação.
 5. [Resposta ponto a ponto](basico/aula-05-resposta-ponto-a-ponto.md): réplica fundamentada, fato conferido e pedido concreto.
+6. [Feed](basico/aula-06-feed.md): seu jornal pessoal escrito pelo Muse, tema e tom mandados por você.
 
 ## Médio, pra quem usa todo dia
 
