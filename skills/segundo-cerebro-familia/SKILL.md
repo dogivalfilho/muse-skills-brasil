@@ -1,6 +1,6 @@
 ---
 name: segundo-cerebro-familia
-description: Segundo cérebro da família com o Muse: memória organizada, legado em vídeo e foto, custódia compartilhada e escopo claro do que compartilhar com cada pessoa pelos Muses conectados. Use quando o usuário quiser organizar memória da família, preservar vídeos e fotos para o futuro, conectar parentes ou definir o que cada um pode receber.
+description: "Segundo cérebro da família com o Muse: memória organizada, legado em vídeo e foto, custódia compartilhada e escopo claro do que compartilhar com cada pessoa pelos Muses conectados. Use quando o usuário quiser organizar memória da família, preservar vídeos e fotos para o futuro, conectar parentes ou definir o que cada um pode receber."
 category: productivity
 ---
 
