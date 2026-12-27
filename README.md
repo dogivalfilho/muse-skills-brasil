@@ -57,6 +57,9 @@ Quem conclui um nível mostrando os exercícios ganha [certificado](certificados
 ## Rede Muse: família e equipe trabalhando juntas
 
 Conector liga o Muse nas suas contas. Rede Muse liga o seu Muse no Muse de outra pessoa: os agentes combinam horário, passam recado, dividem tarefa e cuidam de plano junto, sem você virar mensageiro. Cada conexão tem regra escrita por você do que pode compartilhar, com quem e pra quê; fora da regra, pergunta antes. A [aula da Rede Muse](curso/medio/aula-08-rede-muse.md) ensina a começar estreito e ampliar com confiança.
+## Conectores: o Muse ligado nas suas contas
+
+Skill é a receita, conector é a cozinha ligada. Com conector, o Muse trabalha dentro do que você já usa, com a sua permissão por serviço: e-mail e calendário, arquivos e documentos, redes sociais, compras e entregas, música e mídia. Comece por um só, o que mais te toma tempo, peça primeiro leitura e aprove cada ação que envia, publica ou compra. Não gostou, desligue e o acesso corta na hora. A [aula de conectores](curso/medio/aula-07-conectores.md) ensina o caminho seguro.
 
 ## Ainda não usa o Muse? Entre ganhando 1 bilhão de tokens
 

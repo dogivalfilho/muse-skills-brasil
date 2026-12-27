@@ -27,6 +27,7 @@ Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a
 4. [Gestão de redes sociais](medio/aula-04-gestao-redes-sociais.md): calendário em lote e leitura semanal de desempenho.
 5. [Negociação de vendas](medio/aula-05-negociacao-de-vendas.md): vitrine, mercado e objeção sem revelar o piso.
 6. [Vídeo de divulgação com IA](medio/aula-06-video-ugc-divulgacao.md): rótulo sempre, sem fingir depoimento.
+7. [Conectores](medio/aula-07-conectores.md): ligue o Muse nas suas contas com segurança, um serviço por vez.
 8. [Rede Muse](medio/aula-08-rede-muse.md): seu Muse trabalhando com o Muse de quem você ama, com regra sua do que compartilha.
 
 ## Avançado, pra quem quer o teto
