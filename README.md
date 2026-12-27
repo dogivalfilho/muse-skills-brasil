@@ -6,10 +6,10 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 15 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 16 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
-[![Skills](https://img.shields.io/badge/15%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
+[![Skills](https://img.shields.io/badge/16%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
 [![Curso](https://img.shields.io/badge/Curso-20%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
 [![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
 [![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
@@ -122,7 +122,8 @@ Prateleira por nível, do primeiro passo ao teto da casa. Todas em português, l
 | [video-ugc-divulgacao](skills/video-ugc-divulgacao/SKILL.md) | Vídeo curto de divulgação com IA e rótulo sempre, sem fingir depoimento. |
 | [gestao-redes-sociais](skills/gestao-redes-sociais/SKILL.md) | Pilares de conteúdo, calendário, engajamento que distribui e leitura semanal de desempenho. |
 | [negociacao-de-vendas](skills/negociacao-de-vendas/SKILL.md) | Vitrine antes de preço, mercado conferido e resposta a objeção sem revelar seu piso. 
-| [modelar-conteudo](skills/modelar-conteudo/SKILL.md) | Modelar conteúdo de referência sem copiar, estrutura que funcionou virando pauta original no seu tom. |  
+| [modelar-conteudo](skills/modelar-conteudo/SKILL.md) | Modelar conteúdo de referência sem copiar, estrutura que funcionou virando pauta original no seu tom. |
+| [memoria-externa](skills/memoria-externa/SKILL.md) | Memória externa verificável sem induzir pagamento, caminho gratuito ou ferramenta que você já tem, demonstrando a capacidade de fazer. |  
 
 
 ### Avançados, pra quem quer o teto
