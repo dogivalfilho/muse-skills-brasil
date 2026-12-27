@@ -21,7 +21,7 @@
 <style>
 body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#071522;color:#eef6ff;line-height:1.55}
 main{max-width:880px;margin:0 auto;padding:32px 20px 56px}
-.hero{text-align:center;padding:24px 0 8px}
+.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:40px 20px 34px;margin:-32px calc(50% - 50vw) 10px;background:linear-gradient(180deg,rgba(7,21,34,.2),rgba(7,21,34,0) 45%,#071522 98%)}.hero::before{content:"";position:absolute;inset:0 0 0 auto;width:min(64vw,1220px);z-index:-1;background:linear-gradient(90deg,#071522 0%,rgba(7,21,34,.62) 26%,rgba(7,21,34,.08) 58%,rgba(7,21,34,.18) 100%),linear-gradient(180deg,rgba(7,21,34,.38),transparent 34%,transparent 66%,#071522 100%),url("assets/banner-v3-bandeira.png") right center/215% auto no-repeat;pointer-events:none}.hero>*{position:relative}h1,.sub{text-shadow:0 2px 14px rgba(0,0,0,.8),0 1px 3px rgba(0,0,0,.95)}.sub{color:#e2eff9}.botoes a.secundario{background:rgba(7,21,34,.82);border-color:#5b7d99}@media(max-width:640px){.hero{padding:30px 18px 28px}.hero::before{inset:0 0 auto auto;width:100%;height:360px;opacity:.82;background:linear-gradient(90deg,rgba(7,21,34,.94) 0%,rgba(7,21,34,.74) 50%,rgba(7,21,34,.34) 100%),linear-gradient(180deg,rgba(7,21,34,.42),transparent 38%,#071522 100%),url("assets/banner-v3-bandeira.png") right center/215% auto no-repeat}.hero img.mascote{width:150px;height:150px}h1{font-size:1.9rem}}
 .hero img.mascote{width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid #22c55e}
 h1{font-size:2.2rem;line-height:1.15;margin:18px 0 8px}
 h1 .verde{color:#22c55e} h1 .amarelo{color:#facc15}
