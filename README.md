@@ -27,6 +27,20 @@ Skill é texto que ensina o assistente a trabalhar do seu jeito. E texto bom se 
 
 Aqui nasceu a primeira conversa brasileira sobre skills do Muse. Quem chega agora ajuda a construir a casa.
 
+## Escolha seu caminho
+
+| Caminho | Pra quem | Primeiro passo |
+| --- | --- | --- |
+| **Quero usar agora** | Já usa o Muse e quer resultado hoje | Pegue uma [skill do catálogo](#skills-do-catálogo) e teste num caso real seu. |
+| **Quero aprender do zero** | Chegou agora ou ainda não usa | Faça o [curso gratuito](curso/README.md) pelo nível básico, com certificado. |
+| **Quero contribuir** | Tem dúvida, aprendizado ou skill própria | Se apresente nas [discussões](../../discussions) e conte o que você faz hoje. |
+
+## Comece em 5 minutos
+
+1. **Copie uma skill básica**, por exemplo [organizacao-de-arquivos](skills/organizacao-de-arquivos/SKILL.md) ou [resposta-ponto-a-ponto](skills/resposta-ponto-a-ponto/SKILL.md), e peça pro seu Muse usar.
+2. **Rode num caso real curto**, uma pasta bagunçada, um texto pra responder, um trabalho que se repete.
+3. **Mostre no fórum em 3 linhas**, na categoria **Aprendizados** ou **Mostre sua skill**: o que testei, o que quebrou, o que ajustei. Relato de falha vale tanto quanto sucesso, é assim que a casa aprende.
+
 ## Como participar
 
 | Quero... | Onde |
@@ -53,6 +67,12 @@ Três níveis, 20 aulas (básico 6, médio 9, avançado 5), exercício pra mostr
 </div>
 
 Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
+
+**Certificado em 3 passos:**
+
+1. **Faça as aulas do nível**, na ordem, cada uma com exercício curto.
+2. **Poste os exercícios no fórum**, mostrando o que fez de verdade. Quem só leu não ganha.
+3. **Peça o certificado** com seu nome e os links dos exercícios. A manutenção confere e emite em PDF e imagem, gratuito pra quem chegou primeiro.
 
 ## Conectores: o Muse ligado nas suas contas
 
