@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-v2.png" alt="Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse" width="100%">
+<img src="assets/banner-v3-bandeira.png" alt="Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse" width="100%">
 
 # Muse Skills Brasil
 
