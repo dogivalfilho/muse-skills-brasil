@@ -19,14 +19,14 @@ Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a
 4. [Backup 3-2-1](basico/aula-04-backup-3-2-1.md): três cópias, duas mídias, uma fora de casa, para o que não tem refação.
 5. [Resposta ponto a ponto](basico/aula-05-resposta-ponto-a-ponto.md): réplica fundamentada, fato conferido e pedido concreto.
 
-## Médio, pra quem usa todo dia (em breve)
+## Médio, pra quem usa todo dia
 
-1. Skills: ler antes de instalar e adaptar às suas regras.
-2. Autocrítica de criador: vídeo e arte que não voltam com correção.
-3. Identidade visual em miniatura.
-4. Gestão de redes sociais com calendário e leitura de desempenho.
-5. Negociação de vendas sem revelar o piso.
-6. Vídeo de divulgação com IA e rótulo, sem fingir depoimento.
+1. [Skills](medio/aula-01-skills.md): ler antes de instalar e adaptar às suas regras.
+2. [Autocrítica de criador](medio/aula-02-autocritica-criador.md): vídeo e arte que não voltam com correção.
+3. [Identidade visual](medio/aula-03-identidade-visual.md): hierarquia e teste dos 3 segundos em miniatura.
+4. [Gestão de redes sociais](medio/aula-04-gestao-redes-sociais.md): calendário em lote e leitura semanal de desempenho.
+5. [Negociação de vendas](medio/aula-05-negociacao-de-vendas.md): vitrine, mercado e objeção sem revelar o piso.
+6. [Vídeo de divulgação com IA](medio/aula-06-video-ugc-divulgacao.md): rótulo sempre, sem fingir depoimento.
 
 ## Avançado, pra quem quer o teto (em breve)
 
