@@ -1,6 +1,6 @@
 ---
 name: vendedor-profissional
-description: Vendedor profissional para item usado, veículo, imóvel ou produto próprio: vitrine antes de preço, leitura de mercado, oferta redesenhada, categoria certa, foto tratada e resposta a objeção sem revelar o piso interno. Use quando o usuário quiser vender algo, melhorar anúncio, responder comprador ou decidir preço e margem.
+description: "Vendedor profissional para item usado, veículo, imóvel ou produto próprio: vitrine antes de preço, leitura de mercado, oferta redesenhada, categoria certa, foto tratada e resposta a objeção sem revelar o piso interno. Use quando o usuário quiser vender algo, melhorar anúncio, responder comprador ou decidir preço e margem."
 category: business
 ---
 
