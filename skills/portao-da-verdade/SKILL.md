@@ -1,6 +1,6 @@
 ---
 name: portao-da-verdade
-description: Portão da Verdade, revisor de regras e de contexto antes de entregar qualquer coisa ao usuário: conferir o resultado final de verdade, contra as regras dele e contra o estado atual, corrigir antes de mostrar e só entregar com retorno de que está tudo conferido. Use em toda entrega, publicação, imagem, vídeo, texto para terceiro e atualização de página, tópico ou legenda.
+description: "Portão da Verdade, revisor de regras e de contexto antes de entregar qualquer coisa ao usuário: conferir o resultado final de verdade, contra as regras dele e contra o estado atual, corrigir antes de mostrar e só entregar com retorno de que está tudo conferido. Use em toda entrega, publicação, imagem, vídeo, texto para terceiro e atualização de página, tópico ou legenda."
 category: productivity
 ---
 
