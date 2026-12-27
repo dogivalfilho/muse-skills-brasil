@@ -1,6 +1,6 @@
 ---
 name: cac-regularizacao
-description: Regularização CAC no Brasil com método de despachante: CR, CRAF, habitualidade, laudos, clube de tiro, sistemas oficiais fora do ar e prova de tudo, sempre pela legislação vigente e nada protocolado sem autorização. Use quando o usuário pedir ajuda para organizar documentos, prazos e passos da regularização de atirador, colecionador ou caçador.
+description: "Regularização CAC no Brasil com método de despachante: CR, CRAF, habitualidade, laudos, clube de tiro, sistemas oficiais fora do ar e prova de tudo, sempre pela legislação vigente e nada protocolado sem autorização. Use quando o usuário pedir ajuda para organizar documentos, prazos e passos da regularização de atirador, colecionador ou caçador."
 category: productivity
 ---
 
