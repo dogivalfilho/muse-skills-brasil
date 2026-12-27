@@ -6,10 +6,10 @@ Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a
 
 ## Como funciona
 
-- Três níveis, do primeiro passo ao teto: básico, médio e avançado.
+- Três níveis, 20 aulas no total, do primeiro passo ao teto: básico (6 aulas), médio (9 aulas) e avançado (5 aulas).
 - Uma aula por vez, na ordem. Quem termina um nível ganha o próximo.
 - Exercício feito se mostra no fórum. Aprender ensinando fixa o aprendizado.
-- Gratuito no nascimento e para quem chegou primeiro. Turma fechada e certificado, se um dia existirem, não fecham a porta de quem começou aqui.
+- Gratuito para quem chegou primeiro. Certificado por nível já existe: mostre os exercícios do nível no fórum e peça com nome e links; a manutenção confere e emite em PDF e imagem. Quem só leu, não ganha. Veja [certificados](../certificados/README.md) e o [tópico de certificados](https://github.com/dogivalfilho/muse-skills-brasil/discussions/14).
 
 ## Básico, pra quem chegou agora
 
