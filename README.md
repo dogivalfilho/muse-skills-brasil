@@ -6,7 +6,7 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 15 skills, curso com 20 aulas, biblioteca com 10 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 15 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
 [![Skills](https://img.shields.io/badge/15%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
