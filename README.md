@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse" width="100%">
+<img src="assets/banner-v2.png" alt="Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse" width="100%">
 
 # Muse Skills Brasil
 
@@ -9,7 +9,10 @@
 Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar.
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
-[![Skills](https://img.shields.io/badge/Skills-cat%C3%A1logo-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
+[![Skills](https://img.shields.io/badge/14%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
+[![Curso](https://img.shields.io/badge/Curso-16%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
+[![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
+[![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
 [![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-0B1E3A?style=for-the-badge)](LICENSE)
 
 </div>
@@ -36,6 +39,20 @@ Aqui nasceu a primeira conversa brasileira sobre skills do Muse. Quem chega agor
 | Fazer o curso gratuito | [Curso Muse na Prática](curso/README.md), básico, médio e avançado, com exercício pra mostrar no fórum. |
 
 Não precisa saber programar. Contar o que você tentou e o que aconteceu já ajuda todo mundo.
+
+## Curso Muse na Prática, gratuito com certificado
+
+Três níveis, 16 aulas, exercício pra mostrar no fórum e certificado por nível. Clique no cartão do seu nível:
+
+<div align="center">
+
+[<img src="assets/nivel-basico.png" alt="Nível Básico, pra quem chegou agora" width="32%">](curso/basico/aula-01-primeiros-passos.md)
+[<img src="assets/nivel-medio.png" alt="Nível Médio, pra quem usa todo dia" width="32%">](curso/medio/aula-01-skills.md)
+[<img src="assets/nivel-avancado.png" alt="Nível Avançado, pra quem quer o teto" width="32%">](curso/avancado/aula-01-fotografia-avancada.md)
+
+</div>
+
+Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
 
 ## Skills do catálogo
 
