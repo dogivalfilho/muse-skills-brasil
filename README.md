@@ -6,10 +6,10 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 22 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 23 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
-[![Skills](https://img.shields.io/badge/22%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
+[![Skills](https://img.shields.io/badge/23%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
 [![Curso](https://img.shields.io/badge/Curso-20%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
 [![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
 [![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
@@ -141,6 +141,7 @@ Prateleira por nível, do primeiro passo ao teto da casa. Todas em português, l
 | [saude-organizada](skills/saude-organizada/SKILL.md) | Exames pesquisáveis, preparo claro, lembretes e perguntas prontas para a consulta, sem diagnóstico. | |
 | [causa-com-dignidade](skills/causa-com-dignidade/SKILL.md) | Causa social com dignidade, história verdadeira, imagem autorizada e prestação de contas visível. | |
 | [cac-regularizacao](skills/cac-regularizacao/SKILL.md) | Regularização CAC nos sistemas oficiais, com checklist, vencimentos, guias e comprovantes conferidos. |
+| [portao-da-verdade](skills/portao-da-verdade/SKILL.md) | Portão da Verdade, nunca entregar sem conferir, revisor de regras e de contexto antes de qualquer entrega. |
 
 ## Regras da casa
 
