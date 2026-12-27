@@ -2,6 +2,8 @@
 
 Obrigado por querer somar. Há três jeitos de contribuir, do mais simples ao mais completo.
 
+**Não precisa saber programar.** Um relato de falha, uma correção que virou regra no seu uso ou uma dúvida bem contada já são contribuição de verdade nesta casa. Skill é texto em português, e texto bom nasce de uso real, não de código.
+
 ## 1. Conversar
 
 Dúvida, aprendizado e ideia vão nas [Discussions](../../discussions). Não precisa saber programar. Contar o que você tentou e o que aconteceu já ajuda todo mundo.

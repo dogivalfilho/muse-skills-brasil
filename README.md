@@ -6,11 +6,11 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 14 skills, curso com 20 aulas, biblioteca com 10 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar.
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
 [![Skills](https://img.shields.io/badge/14%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
-[![Curso](https://img.shields.io/badge/Curso-20%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
+[![Curso](https://img.shields.io/badge/Curso-16%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
 [![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
 [![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
 [![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-0B1E3A?style=for-the-badge)](LICENSE)
@@ -27,6 +27,20 @@ Skill é texto que ensina o assistente a trabalhar do seu jeito. E texto bom se 
 
 Aqui nasceu a primeira conversa brasileira sobre skills do Muse. Quem chega agora ajuda a construir a casa.
 
+## Escolha seu caminho
+
+| Caminho | Pra quem | Primeiro passo |
+| --- | --- | --- |
+| **Quero usar agora** | Já usa o Muse e quer resultado hoje | Pegue uma [skill do catálogo](#skills-do-catálogo) e teste num caso real seu. |
+| **Quero aprender do zero** | Chegou agora ou ainda não usa | Faça o [curso gratuito](curso/README.md) pelo nível básico, com certificado. |
+| **Quero contribuir** | Tem dúvida, aprendizado ou skill própria | Se apresente nas [discussões](../../discussions) e conte o que você faz hoje. |
+
+## Comece em 5 minutos
+
+1. **Copie uma skill básica**, por exemplo [organizacao-de-arquivos](skills/organizacao-de-arquivos/SKILL.md) ou [resposta-ponto-a-ponto](skills/resposta-ponto-a-ponto/SKILL.md), e peça pro seu Muse usar.
+2. **Rode num caso real curto**, uma pasta bagunçada, um texto pra responder, um trabalho que se repete.
+3. **Mostre no fórum em 3 linhas**, na categoria **Aprendizados** ou **Mostre sua skill**: o que testei, o que quebrou, o que ajustei. Relato de falha vale tanto quanto sucesso, é assim que a casa aprende.
+
 ## Como participar
 
 | Quero... | Onde |
@@ -42,7 +56,7 @@ Não precisa saber programar. Contar o que você tentou e o que aconteceu já aj
 
 ## Curso Muse na Prática, gratuito com certificado
 
-Três níveis, 20 aulas (básico 6, médio 9, avançado 5), exercício pra mostrar no fórum e certificado por nível. Clique no cartão do seu nível:
+Três níveis, 16 aulas, exercício pra mostrar no fórum e certificado por nível. Clique no cartão do seu nível:
 
 <div align="center">
 
@@ -53,6 +67,12 @@ Três níveis, 20 aulas (básico 6, médio 9, avançado 5), exercício pra mostr
 </div>
 
 Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
+
+**Certificado em 3 passos:**
+
+1. **Faça as aulas do nível**, na ordem, cada uma com exercício curto.
+2. **Poste os exercícios no fórum**, mostrando o que fez de verdade. Quem só leu não ganha.
+3. **Peça o certificado** com seu nome e os links dos exercícios. A manutenção confere e emite em PDF e imagem, gratuito pra quem chegou primeiro.
 
 ## Conectores: o Muse ligado nas suas contas
 
