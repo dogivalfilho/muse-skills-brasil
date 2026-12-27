@@ -54,6 +54,16 @@ Três níveis, 16 aulas, exercício pra mostrar no fórum e certificado por nív
 
 Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
 
+## Ainda não usa o Muse? Entre ganhando 1 bilhão de tokens
+
+<div align="center">
+
+<img src="assets/convite-codigo.png" alt="Convite Muse Skills Brasil: entre no Muse e ganhe 1 bilhão de tokens com o código D5PYQ1" width="420">
+
+</div>
+
+Crie sua conta no Muse e resgate o código **D5PYQ1** nas Configurações em até 48 horas após entrar: você ganha 1 bilhão de tokens e quem convidou ganha outro bilhão. O código tem usos limitados e a recompensa é promocional, pode mudar. Depois volte aqui, se apresente e comece pelo nível básico.
+
 ## Skills do catálogo
 
 Prateleira por nível, do primeiro passo ao teto da casa. Todas em português, lidas inteiras e conferidas antes de entrar.
