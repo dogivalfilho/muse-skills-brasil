@@ -28,13 +28,13 @@ Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a
 5. [Negociação de vendas](medio/aula-05-negociacao-de-vendas.md): vitrine, mercado e objeção sem revelar o piso.
 6. [Vídeo de divulgação com IA](medio/aula-06-video-ugc-divulgacao.md): rótulo sempre, sem fingir depoimento.
 
-## Avançado, pra quem quer o teto (em breve)
+## Avançado, pra quem quer o teto
 
-1. Fotografia avançada com edição que preserva a verdade.
-2. Automação confiável: rotina que avisa quando falha, não cala.
-3. Orquestração de agentes trabalhando em paralelo.
-4. Investigação OSINT lícita com fonte e grau de confiança.
-5. Prova digital forense: hash, custódia e linha do tempo.
+1. [Fotografia avançada](avancado/aula-01-fotografia-avancada.md): composição, luz e edição que preserva a verdade.
+2. [Automação confiável](avancado/aula-02-automacao-confiavel.md): rotina que avisa quando falha, não cala.
+3. [Orquestração de agentes](avancado/aula-03-orquestracao-de-agentes.md): agentes em paralelo com dono, prazo e conferência.
+4. [Investigação OSINT lícita](avancado/aula-04-investigacao-osint.md): fontes públicas com proveniência e grau de confiança.
+5. [Prova digital forense](avancado/aula-05-prova-digital-forense.md): hash, custódia e linha do tempo.
 
 ## Comece agora
 
