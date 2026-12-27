@@ -54,6 +54,10 @@ Três níveis, 16 aulas, exercício pra mostrar no fórum e certificado por nív
 
 Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
 
+## Conectores: o Muse ligado nas suas contas
+
+Skill é a receita, conector é a cozinha ligada. Com conector, o Muse trabalha dentro do que você já usa, com a sua permissão por serviço: e-mail e calendário, arquivos e documentos, redes sociais, compras e entregas, música e mídia. Comece por um só, o que mais te toma tempo, peça primeiro leitura e aprove cada ação que envia, publica ou compra. Não gostou, desligue e o acesso corta na hora. A [aula de conectores](curso/medio/aula-07-conectores.md) ensina o caminho seguro.
+
 ## Ainda não usa o Muse? Entre ganhando 1 bilhão de tokens
 
 <div align="center">
