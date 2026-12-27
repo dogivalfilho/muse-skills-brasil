@@ -1,6 +1,6 @@
 # Biblioteca da casa
 
-10 guias curtos e práticos do Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse. Quem procura "como faço isso no Muse" acha resposta guardada aqui, sem depender de conversa perdida.
+11 guias curtos e práticos do Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse. Quem procura "como faço isso no Muse" acha resposta guardada aqui, sem depender de conversa perdida.
 
 ## Por assunto
 
@@ -14,6 +14,7 @@
 - **Segurança:** [Senha, código e permissão sem cair em golpe](guia-seguranca.md)
 - **Feed:** [Feed que serve pra você](guia-feed.md): pedido forte em uma frase e correção pelo uso.
 - **Google Vids:** [Vídeo sem gastar crédito do Muse](guia-video-sem-gastar-credito.md): direção aqui, produção no Google Vids.
+- **Crescer com conteúdo:** [Dez lições dos especialistas para a casa](guia-crescer-com-conteudo.md): convite claro, caminho curto e prova mostrada.
 
 ## Regra da biblioteca
 
