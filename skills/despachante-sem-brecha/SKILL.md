@@ -1,6 +1,6 @@
 ---
 name: despachante-sem-brecha
-description: Despachante sem brecha para burocracia e regularização: estudar a regra antes, conferir documento pelo conteúdo, validade pela legislação vigente, consultar por escrito na dúvida e nada protocolado sem autorização do usuário. Use quando o usuário pedir ajuda com documento, prazo, certidão, renovação, processo administrativo ou qualquer trâmite onde um erro custa caro.
+description: "Despachante sem brecha para burocracia e regularização: estudar a regra antes, conferir documento pelo conteúdo, validade pela legislação vigente, consultar por escrito na dúvida e nada protocolado sem autorização do usuário. Use quando o usuário pedir ajuda com documento, prazo, certidão, renovação, processo administrativo ou qualquer trâmite onde um erro custa caro."
 category: productivity
 ---
 
