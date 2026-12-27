@@ -1,22 +1,40 @@
+<div align="center">
+
+<img src="assets/banner.png" alt="Muse Skills Brasil, o primeiro fórum brasileiro de skills do Muse" width="100%">
+
 # Muse Skills Brasil
 
-Fórum brasileiro de skills do Muse: discussão, dúvidas, aprendizados e skills em português.
+**O primeiro fórum brasileiro de skills do Muse.**
 
-Aqui a gente troca o que aprendeu usando o Muse no dia a dia: o que funcionou, o que quebrou, a correção que virou regra e a skill que nasceu disso. Skill é texto que ensina o assistente a trabalhar do seu jeito, e texto bom se compartilha.
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar.
+
+[![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
+[![Skills](https://img.shields.io/badge/Skills-cat%C3%A1logo-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-0B1E3A?style=for-the-badge)](LICENSE)
+
+</div>
+
+---
+
+## Por que este fórum existe
+
+O catálogo mundial de skills é ótimo, mas é em inglês e quase sem conversa. Faltava um lugar em português pra perguntar, mostrar o que fez, contar o que quebrou e compartilhar a correção que virou regra.
+
+Skill é texto que ensina o assistente a trabalhar do seu jeito. E texto bom se compartilha.
+
+Aqui nasceu a primeira conversa brasileira sobre skills do Muse. Quem chega agora ajuda a construir a casa.
 
 ## Como participar
 
-1. **Tem uma dúvida?** Abra um tópico em [Discussions](../../discussions), categoria **Dúvidas**. Conte o que você tentou e o que aconteceu.
-2. **Aprendeu algo?** Poste em **Aprendizados**. Correção sua que virou regra vale ouro pra quem vem depois.
-3. **Criou uma skill?** Mostre em **Mostre sua skill** e, se quiser ela no catálogo, proponha pela pasta `skills/` seguindo o [CONTRIBUTING.md](CONTRIBUTING.md).
-4. **Teve uma ideia?** Categoria **Ideias**, sem compromisso.
+| Quero... | Onde |
+| --- | --- |
+| Tirar uma dúvida | [Discussions](../../discussions), categoria **Dúvidas**. Conte o que tentou e o que aconteceu. |
+| Contar o que aprendi | Categoria **Aprendizados**. Correção sua que virou regra vale ouro pra quem vem depois. |
+| Mostrar minha skill | Categoria **Mostre sua skill**. Conte o uso real e receba leitura da comunidade. |
+| Propor uma ideia | Categoria **Ideias**, sem compromisso. |
+| Colocar minha skill no catálogo | Pasta `skills/`, seguindo o [CONTRIBUTING.md](CONTRIBUTING.md). |
 
-## Regras da casa
-
-- Skill só entra lida inteira e conferida. Nada de enviar dado pra fora, nada de pedir senha ou chave, nada de instalador. Skill é texto, e texto a gente lê antes de confiar.
-- Quem propõe explica o uso concreto: pra que serve, quando usar, o que muda no trabalho.
-- Respeito sempre. O [código de conduta](CODE_OF_CONDUCT.md) vale pra todo mundo, inclusive pra quem mantém o fórum.
-- Português é a língua da casa. Termo técnico em inglês pode, desde que explicado.
+Não precisa saber programar. Contar o que você tentou e o que aconteceu já ajuda todo mundo.
 
 ## Skills do catálogo
 
@@ -24,8 +42,19 @@ Aqui a gente troca o que aprendeu usando o Muse no dia a dia: o que funcionou, o
 | --- | --- |
 | [autocritica-criador](skills/autocritica-criador/SKILL.md) | O criador é seu maior analista: checklist antes, durante e depois de criar vídeo e design, com hierarquia, áreas seguras, gancho, áudio e QC no arquivo exportado. |
 
-## Por que este fórum existe
+## Regras da casa
 
-O catálogo mundial de skills é em inglês e quase sem conversa. Faltava um lugar em português pra perguntar, mostrar e aprender junto. Este é esse lugar, feito por quem usa o Muse todo dia, para quem usa ou quer usar.
+- **Skill só entra lida inteira e conferida.** Nada de enviar dado pra fora, nada de pedir senha ou chave, nada de instalador, nada de instrução escondida. Skill é texto, e texto a gente lê antes de confiar.
+- **Quem propõe explica o uso concreto:** pra que serve, quando usar, o que muda no trabalho.
+- **Respeito sempre.** O [código de conduta](CODE_OF_CONDUCT.md) vale pra todo mundo, inclusive pra quem mantém o fórum.
+- **Português é a língua da casa.** Termo técnico em inglês pode, desde que explicado.
+
+## Comece agora
+
+Se apresente nas [discussões](../../discussions) contando o que você faz com o Muse hoje, ou traga sua primeira dúvida. A casa é sua.
+
+<div align="center">
 
 Licença MIT. Use, adapte e compartilhe, mantendo o crédito.
+
+</div>
