@@ -6,10 +6,10 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 16 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 22 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
-[![Skills](https://img.shields.io/badge/16%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
+[![Skills](https://img.shields.io/badge/22%20skills-em%20portugu%C3%AAs-FFC828?style=for-the-badge&labelColor=0B1E3A)](skills/)
 [![Curso](https://img.shields.io/badge/Curso-20%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
 [![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
 [![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
@@ -134,7 +134,13 @@ Prateleira por nível, do primeiro passo ao teto da casa. Todas em português, l
 | [automacao-confiavel](skills/automacao-confiavel/SKILL.md) | Rotina que avisa quando falha, em vez de falhar calada. |
 | [orquestracao-de-agentes](skills/orquestracao-de-agentes/SKILL.md) | Agentes trabalhando em paralelo com dono, prazo e conferência do resultado. |
 | [investigacao-osint](skills/investigacao-osint/SKILL.md) | Investigação lícita em fontes públicas, com proveniência e grau de confiança. |
-| [prova-digital-forense](skills/prova-digital-forense/SKILL.md) | Preservação, hash, cadeia de custódia e linha do tempo de prova digital. |
+| [prova-digital-forense](skills/prova-digital-forense/SKILL.md) | Preservação, hash, cadeia de custódia e linha do tempo de prova digital. | |
+| [despachante-sem-brecha](skills/despachante-sem-brecha/SKILL.md) | Burocracia e regularização sem brecha, regra vigente conferida e nada protocolado sem autorização. | |
+| [segundo-cerebro-familia](skills/segundo-cerebro-familia/SKILL.md) | Memória da família e legado em foto e vídeo, com custódia, escopo e entrega por pessoa. | |
+| [vendedor-profissional](skills/vendedor-profissional/SKILL.md) | Venda com prova, proposta com escopo e limite, objeção tratada sem desconto por reflexo. | |
+| [saude-organizada](skills/saude-organizada/SKILL.md) | Exames pesquisáveis, preparo claro, lembretes e perguntas prontas para a consulta, sem diagnóstico. | |
+| [causa-com-dignidade](skills/causa-com-dignidade/SKILL.md) | Causa social com dignidade, história verdadeira, imagem autorizada e prestação de contas visível. | |
+| [cac-regularizacao](skills/cac-regularizacao/SKILL.md) | Regularização CAC nos sistemas oficiais, com checklist, vencimentos, guias e comprovantes conferidos. |
 
 ## Regras da casa
 
