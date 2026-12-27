@@ -54,12 +54,17 @@ Três níveis, 16 aulas, exercício pra mostrar no fórum e certificado por nív
 
 Quem conclui um nível mostrando os exercícios ganha [certificado](certificados/README.md) e sobe de [graduação na casa](graduacao/README.md), do Chegou agora ao Guardião da casa.
 
-## Rede Muse: família e equipe trabalhando juntas
-
-Conector liga o Muse nas suas contas. Rede Muse liga o seu Muse no Muse de outra pessoa: os agentes combinam horário, passam recado, dividem tarefa e cuidam de plano junto, sem você virar mensageiro. Cada conexão tem regra escrita por você do que pode compartilhar, com quem e pra quê; fora da regra, pergunta antes. A [aula da Rede Muse](curso/medio/aula-08-rede-muse.md) ensina a começar estreito e ampliar com confiança.
 ## Conectores: o Muse ligado nas suas contas
 
 Skill é a receita, conector é a cozinha ligada. Com conector, o Muse trabalha dentro do que você já usa, com a sua permissão por serviço: e-mail e calendário, arquivos e documentos, redes sociais, compras e entregas, música e mídia. Comece por um só, o que mais te toma tempo, peça primeiro leitura e aprove cada ação que envia, publica ou compra. Não gostou, desligue e o acesso corta na hora. A [aula de conectores](curso/medio/aula-07-conectores.md) ensina o caminho seguro.
+
+## Rede Muse: família e equipe trabalhando juntas
+
+Conector liga o Muse nas suas contas. Rede Muse liga o seu Muse no Muse de outra pessoa: os agentes combinam horário, passam recado, dividem tarefa e cuidam de plano junto, sem você virar mensageiro. Cada conexão tem regra escrita por você do que pode compartilhar, com quem e pra quê; fora da regra, pergunta antes. A [aula da Rede Muse](curso/medio/aula-08-rede-muse.md) ensina a começar estreito e ampliar com confiança.
+
+## Feed: seu jornal pessoal
+
+A aba Feed do Muse é um jornal escrito pra uma pessoa só, você: posts curtos sobre o que você acompanha, no tema e no tom que você mandar. A [aula do Feed](curso/basico/aula-06-feed.md) ensina a pedir bem e corrigir pelo uso.
 
 ## Biblioteca da casa
 
