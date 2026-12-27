@@ -6,10 +6,10 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 24 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 44 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
-[![24 skills em português](assets/selo-24-skills.svg)](skills/)
+[![44 skills em português](assets/selo-44-skills.svg)](skills/)
 [![Curso](https://img.shields.io/badge/Curso-20%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
 [![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
 [![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
@@ -99,6 +99,33 @@ Guias curtos e práticos por assunto, primeiros passos, skills, conectores, Rede
 </div>
 
 Crie sua conta no Muse e resgate o código **D5PYQ1** nas Configurações em até 48 horas após entrar: você ganha 1 bilhão de tokens e quem convidou ganha outro bilhão. O código tem usos limitados e a recompensa é promocional, pode mudar. Depois volte aqui, se apresente e comece pelo nível básico.
+
+## Skills de profissão
+
+Vinte profissões ganharam skill própria na prateleira, uma para cada ofício, para organizar a papelada, preparar rascunhos e deixar o dia mais leve. O assistente organiza e prepara; o profissional habilitado decide e assina. Nada aqui substitui o julgamento de quem tem registro, experiência e responsabilidade pelo trabalho.
+
+| Profissão | O que a skill ajuda a preparar |
+| --- | --- |
+| [Advogado](skills/profissao-advogado/SKILL.md) | Prazos, peças e atendimento organizados para revisão do advogado. |
+| [Médico](skills/profissao-medico/SKILL.md) | Prontuário, orientações e rotina clínica preparados para decisão do médico. |
+| [Enfermeiro](skills/profissao-enfermeiro/SKILL.md) | Escalas, registros e cuidados organizados para a equipe de enfermagem. |
+| [Professor](skills/profissao-professor/SKILL.md) | Aulas, atividades e correções preparadas para o professor adaptar. |
+| [Engenheiro civil](skills/profissao-engenheiro-civil/SKILL.md) | Orçamentos, cronogramas e relatórios de obra para revisão do engenheiro. |
+| [Contador](skills/profissao-contador/SKILL.md) | Obrigações, documentos e prazos contábeis organizados por cliente. |
+| [Administrador](skills/profissao-administrador/SKILL.md) | Processos, indicadores e reuniões preparados para decidir com clareza. |
+| [Vendedor](skills/profissao-vendedor/SKILL.md) | Abordagem, proposta e acompanhamento de clientes sem perder o fio. |
+| [Motorista](skills/profissao-motorista/SKILL.md) | Rotas, entregas, custos e manutenção do veículo em ordem. |
+| [Eletricista](skills/profissao-eletricista/SKILL.md) | Orçamentos, materiais e segurança do serviço elétrico preparados. |
+| [Mecânico](skills/profissao-mecanico/SKILL.md) | Diagnóstico, orçamento e histórico do veículo organizados na oficina. |
+| [Mestre de obras](skills/profissao-mestre-de-obras/SKILL.md) | Equipe, material e andamento da obra acompanhados todo dia. |
+| [Agricultor](skills/profissao-agricultor/SKILL.md) | Plantio, insumos, colheita e custos da lavoura registrados. |
+| [Pecuarista](skills/profissao-pecuarista/SKILL.md) | Rebanho, pasto, vacinação e custos acompanhados sem esquecer data. |
+| [Comerciante](skills/profissao-comerciante/SKILL.md) | Estoque, preços, caixa e clientes organizados para vender melhor. |
+| [Dentista](skills/profissao-dentista/SKILL.md) | Agenda, prontuário e orientações ao paciente preparados. |
+| [Fisioterapeuta](skills/profissao-fisioterapeuta/SKILL.md) | Avaliação, plano de sessões e evolução do paciente registrados. |
+| [Psicólogo](skills/profissao-psicologo/SKILL.md) | Agenda, registros e materiais de apoio com sigilo e cuidado. |
+| [Jornalista](skills/profissao-jornalista/SKILL.md) | Pauta, apuração, fontes e texto preparados para checagem final. |
+| [Programador](skills/profissao-programador/SKILL.md) | Código, testes e documentação preparados para revisão de quem programa. |
 
 ## Skills do catálogo
 
