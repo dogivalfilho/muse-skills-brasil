@@ -1,6 +1,6 @@
 ---
 name: saude-organizada
-description: Saúde organizada com o Muse: exames arquivados e pesquisáveis, preparo e jejum claros, lembretes de medicamento e pesagem, perguntas prontas para o médico e histórico separado por pessoa, sem diagnóstico. Use quando o usuário pedir ajuda para organizar exames, preparar coleta, lembrar remédio ou montar resumo para consulta.
+description: "Saúde organizada com o Muse: exames arquivados e pesquisáveis, preparo e jejum claros, lembretes de medicamento e pesagem, perguntas prontas para o médico e histórico separado por pessoa, sem diagnóstico. Use quando o usuário pedir ajuda para organizar exames, preparar coleta, lembrar remédio ou montar resumo para consulta."
 category: health
 ---
 
