@@ -1,6 +1,6 @@
 ---
 name: causa-com-dignidade
-description: Causa com dignidade nas redes sociais: conteúdo orgânico e acolhedor para causa familiar ou social, foto e cena sempre novas, legenda bilíngue, lei em linguagem simples e nunca expor criança, escola, endereço ou rotina. Use quando o usuário quiser divulgar uma causa, montar calendário de posts ou responder comentários com tom leve e seguro.
+description: "Causa com dignidade nas redes sociais: conteúdo orgânico e acolhedor para causa familiar ou social, foto e cena sempre novas, legenda bilíngue, lei em linguagem simples e nunca expor criança, escola, endereço ou rotina. Use quando o usuário quiser divulgar uma causa, montar calendário de posts ou responder comentários com tom leve e seguro."
 category: social-media
 ---
 
