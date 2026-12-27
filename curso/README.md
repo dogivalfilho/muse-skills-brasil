@@ -30,6 +30,7 @@ Aqui você aprende usando: cada aula é curta, tem exemplo da vida real, passo a
 6. [Vídeo de divulgação com IA](medio/aula-06-video-ugc-divulgacao.md): rótulo sempre, sem fingir depoimento.
 7. [Conectores](medio/aula-07-conectores.md): ligue o Muse nas suas contas com segurança, um serviço por vez.
 8. [Rede Muse](medio/aula-08-rede-muse.md): seu Muse trabalhando com o Muse de quem você ama, com regra sua do que compartilha.
+9. [Vídeo no Google Vids](medio/aula-09-video-google-vids.md): produza vídeo animado na conta Google e guarde o crédito do Muse.
 
 ## Avançado, pra quem quer o teto
 
