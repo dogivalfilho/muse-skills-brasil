@@ -61,6 +61,10 @@ Conector liga o Muse nas suas contas. Rede Muse liga o seu Muse no Muse de outra
 
 Skill é a receita, conector é a cozinha ligada. Com conector, o Muse trabalha dentro do que você já usa, com a sua permissão por serviço: e-mail e calendário, arquivos e documentos, redes sociais, compras e entregas, música e mídia. Comece por um só, o que mais te toma tempo, peça primeiro leitura e aprove cada ação que envia, publica ou compra. Não gostou, desligue e o acesso corta na hora. A [aula de conectores](curso/medio/aula-07-conectores.md) ensina o caminho seguro.
 
+## Biblioteca da casa
+
+Guias curtos e práticos por assunto, primeiros passos, skills, conectores, Rede Muse, foto e vídeo, vendas, automação e segurança, pra achar resposta guardada sem depender de conversa perdida. Dúvida que se repete vira guia. Entre na [biblioteca](biblioteca/README.md).
+
 ## Ainda não usa o Muse? Entre ganhando 1 bilhão de tokens
 
 <div align="center">
