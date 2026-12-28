@@ -6,10 +6,10 @@
 
 **O primeiro fórum brasileiro de skills do Muse.**
 
-Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 45 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
+Discussão, dúvidas, aprendizados e skills em português, feito por quem usa o Muse todo dia, para quem usa ou quer usar. Prateleira com 46 skills, curso com 20 aulas, biblioteca com 11 guias e certificados por nível. Site: https://dogivalfilho.github.io/muse-skills-brasil/ · Vídeo: https://youtu.be/GCYrJENgsuw
 
 [![Discussões](https://img.shields.io/badge/Discuss%C3%B5es-participe-007846?style=for-the-badge)](../../discussions)
-[![45 skills em português](assets/selo-45-skills.svg)](skills/)
+[![46 skills em português](assets/selo-46-skills.svg)](skills/)
 [![Curso](https://img.shields.io/badge/Curso-20%20aulas%20gr%C3%A1tis-007846?style=for-the-badge)](curso/README.md)
 [![Certificados](https://img.shields.io/badge/Certificados-por%20n%C3%ADvel-0B1E3A?style=for-the-badge)](certificados/README.md)
 [![Graduação](https://img.shields.io/badge/Gradua%C3%A7%C3%A3o-por%20m%C3%A9rito-FFC828?style=for-the-badge&labelColor=0B1E3A)](graduacao/README.md)
@@ -151,7 +151,8 @@ Prateleira por nível, do primeiro passo ao teto da casa. Todas em português, l
 | [negociacao-de-vendas](skills/negociacao-de-vendas/SKILL.md) | Vitrine antes de preço, mercado conferido e resposta a objeção sem revelar seu piso. 
 | [modelar-conteudo](skills/modelar-conteudo/SKILL.md) | Modelar conteúdo de referência sem copiar, estrutura que funcionou virando pauta original no seu tom. |
 | [memoria-externa](skills/memoria-externa/SKILL.md) | Memória externa verificável sem induzir pagamento, caminho gratuito ou ferramenta que você já tem, demonstrando a capacidade de fazer. |
-| [muse-no-instagram](skills/muse-no-instagram/SKILL.md) | Muse no Instagram em primeira mão, Direct, salvos, Reels e mensagens sem repetir assunto entre canais. |  
+| [muse-no-instagram](skills/muse-no-instagram/SKILL.md) | Muse no Instagram em primeira mão, Direct, salvos, Reels e mensagens sem repetir assunto entre canais. |
+| [rede-muse-segura](skills/rede-muse-segura/SKILL.md) | Rede Muse segura: conectar o seu Muse ao de outra pessoa com convite e aceite, permissões restritas por pessoa e por assunto, espaços compartilhados com colaborador específico e limites claros do que pode ser contado. |  
 
 
 ### Avançados, pra quem quer o teto
