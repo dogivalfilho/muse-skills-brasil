@@ -63,20 +63,6 @@ footer{text-align:center;color:#8fa9c2;margin-top:34px} /* Degradê da bandeira 
 <p>Resgate nas Configurações em até 48 horas após entrar. Usos limitados e recompensa promocional que pode mudar.</p>
 </section>
 <footer>Criado por Dogival Filho, fundador do Muse Skills Brasil.</footer>
-<section aria-label="Contador de acessos" style="text-align:center">
-<h2>👀 Acessos à casa</h2>
-<p id="contador-acessos" aria-live="polite" style="font-size:2.6rem;font-weight:800;color:#facc15;margin:8px 0">…</p>
-<p>visitas contadas desde 27/12/2026, atualizando automaticamente a cada visita.</p>
-</section>
-<section aria-label="Canal do fundador no YouTube" style="text-align:center">
-<h2>▶️ Canal do fundador no YouTube</h2>
-<p style="font-size:2.6rem;font-weight:800;color:#facc15;margin:8px 0">20.000+</p>
-<p>mais de 20.000 visualizações no canal — número do YouTube, separado do contador de visitas deste site acima.</p>
-<p><a href="https://www.youtube.com/@dogivalfilho">youtube.com/@dogivalfilho</a></p>
-</section>
-<script>
-fetch("https://abacus.jasoncameron.dev/hit/dogivalfilho.github.io/muse-skills-brasil-visitas",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){document.getElementById("contador-acessos").textContent=Number(d.value).toLocaleString("pt-BR");}).catch(function(){document.getElementById("contador-acessos").textContent="—";});
-</script>
 </main>
 </body>
 </html>
